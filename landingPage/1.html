@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body { 
+      margin: 0; 
+      font-family: Arial, sans-serif; 
+      line-height: 1.6; 
+      background: lightblue;  /* background color added */
+      color: #222; /* dark text for contrast */
+    }
+    header { background: #333; color: lightblue; padding: 20px 0; text-align: center; }
+    header h1 { margin: 0; }
+    nav a { color: lightblue; margin: 0 10px; text-decoration: none; }
+    section { padding: 40px 20px; }
+    #about img { width: 150px; border-radius: 50%; }
+    .skills, .projects { display: flex; gap: 20px; flex-wrap: wrap; }
+    .skill, .project { flex: 1 1 200px; padding: 20px; background: white; border-radius: 8px; box-shadow: 0 2px 6px rgba(0,0,0,0.1); }
+    footer { background: #222; color: lightblue; text-align: center; padding: 20px; }
+    .btn { display: inline-block; padding: 10px 15px; background: #333; color: lightblue; text-decoration: none; border-radius: 5px; }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Prashant Prajapati</h1>
+    <p>Web Developer | Designer | Programmer</p>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section id="about">
+    <h2>About Me</h2>
+    <img src="image.jpeg" alt="My Photo">
+    <p>Hello! I'm Prashant Prajapati, a passionate web developer skilled in HTML, CSS, and JavaScript.</p>
+    <p>Built a responsive personal portfolio using clean HTML & CSS.
+
+    Developed a sleek, mobile-friendly portfolio site with HTML and CSS.
+    Created a modern, responsive portfolio showcasing projects using HTML/CSS.
+    Designed and coded a minimalist personal portfolio with semantic HTML and modular CSS.
+    Crafted a fast, mobile-first portfolio website using HTML and vanilla CSS.
+    Built a polished portfolio with accessible, semantic HTML and reusable CSS components.
+    Developed a lightweight portfolio site optimized for performance using HTML/CSS.
+    Created a professional personal portfolio with responsive layouts and clean styling.</p>
+  </section>
+
+  <section id="skills">
+    <h2>Skills</h2>
+    <div class="skills">
+      <div class="skill">HTML</div>
+      <div class="skill">CSS</div>
+      <div class="skill">JavaScript</div>
+      <div class="skill">React</div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="projects">
+      <div class="project">
+        <h3>Portfolio Website</h3>
+        <p>A personal portfolio website built using HTML and CSS.</p>
+      </div>
+      <div class="project">
+        <h3>Landing Page</h3>
+        <p>A responsive landing page with modern UI design.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="resume">
+    <h2>Resume</h2>
+    <a href="resume.pdf" class="btn" download>Download My Resume</a>
+  </section>
+
+  <section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: sumitprajapati272@gmail.com</p>
+    <p>Phone: +91 9818655768</p>
+  </section>
+
+  <footer>
+    <p>&copy; 2025 Prashant Prajapati | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>

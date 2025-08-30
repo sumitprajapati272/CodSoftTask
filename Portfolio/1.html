@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>My Portfolio</title>
+  <style>
+    body { margin: 0; font-family: Arial, sans-serif; background: #f5f5f5; }
+
+    /* Navbar */
+    header {
+      background: #222;
+      color: white;
+      padding: 12px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: fixed;
+      width: 100%;
+      top: 0;
+      left: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.4);
+      box-sizing: border-box;
+    }
+    header h2 {
+      margin: 0;
+      font-size: 1.3rem;
+      font-weight: bold;
+      white-space: nowrap;
+    }
+    nav {
+      display: flex;
+      flex-wrap: wrap;   /* agar jagah kam ho to neeche line me aa jaye */
+      gap: 10px;         /* links ke beech spacing */
+      justify-content: flex-end;
+      max-width: 100%;   /* overflow na kare */
+    }
+    nav a {
+      color: white;
+      padding: 6px 10px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+      white-space: nowrap;
+    }
+    nav a:hover { color: lightblue; }
+
+    /* Hero Section */
+    .hero {
+      background: gray;
+      color: white;
+      text-align: center;
+      padding: 150px 20px 100px;
+      position: relative;
+      margin-top: 60px; /* navbar ka space */
+    }
+    .hero h1 {
+      font-size: 2.5rem;
+      font-weight: bold;
+      margin-bottom: 10px;
+    }
+    .hero p {
+      font-size: 1.2rem;
+      margin-bottom: 20px;
+    }
+    .btn {
+      display: inline-block;
+      padding: 10px 20px;
+      background: royalblue;
+      color: white;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      transition: 0.3s;
+    }
+    .btn:hover { background: navy; }
+
+    /* About Section */
+    #about {
+      display: flex;
+      flex-wrap: wrap; /* responsive ke liye */
+      align-items: center;
+      padding: 60px 20px;
+      background: white;
+      gap: 20px;
+    }
+    #about img {
+      width: 250px;
+      border-radius: 10px;
+    }
+    #about .about-text { max-width: 600px; }
+    #about h2 { margin-top: 0; }
+    #about p { margin-bottom: 20px; }
+
+    /* Footer */
+    footer {
+      background: #222;
+      color: white;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <header>
+    <h2>My Portfolio</h2>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#resume">Resume</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <h1>Prashant Prajapati</h1>
+    <p>Web Developer | Designer | Programmer</p>
+    <a href="#contact" class="btn">Hire Me</a>
+  </section>
+
+  <!-- About Section -->
+  <section id="about">
+    <img src="image.jpeg" alt="My Photo">
+    <div class="about-text">
+      <h2>About Me</h2>
+      <p>Hello! I'm Prashant Prajapati, a passionate web developer skilled in HTML, CSS, and JavaScript. I create clean, responsive, and user-friendly websites.</p>
+      <a href="resume.pdf" class="btn" download>Download Resume</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; 2025 Prashant Prajapati | All Rights Reserved</p>
+  </footer>
+
+</body>
+</html>
